@@ -3,6 +3,37 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.2.1](https://github.com/bluelovers/tsdx/compare/@bluelovers/tsdx@4.1.6...@bluelovers/tsdx@4.2.1) (2026-12-06)
+
+
+### BREAKING CHANGES
+
+* **babel:** 整合模組解析器以支援 TypeScript 別名與 Node.js Subpath Imports
+
+
+
+### ✨　Features
+
+* **babel:** 整合模組解析器以支援 TypeScript 別名與 Node.js Subpath Imports ([aac4c29](https://github.com/bluelovers/tsdx/commit/aac4c29b9e36d59029ad801913ad14ed60ad7a15))
+* **test:** 新增 Node.js 原生測試支援與別名解析整合測試 ([e57f198](https://github.com/bluelovers/tsdx/commit/e57f198b6bc7be7f1e2abe51ba18d7284b256efd))
+
+
+### 📦　Code Refactoring
+
+* **test:** 調整測試路徑解析邏輯與清理機制 ([54e1db8](https://github.com/bluelovers/tsdx/commit/54e1db8a1087eaf7dea197dc6f1c2d0c055d13ff))
+
+
+### 🚨　Tests
+
+* **e2e:** 優化端對端測試流程與路徑解析工具 ([e1f80f3](https://github.com/bluelovers/tsdx/commit/e1f80f349ba132295703d2a2c292c35a9e7ecd7e))
+
+
+### 🔖　Miscellaneous
+
+* . ([40b7f33](https://github.com/bluelovers/tsdx/commit/40b7f3320e82f1977ac35d4a2fae7d722e01c823))
+
+
+
 ## [4.1.6](https://github.com/bluelovers/tsdx/compare/@bluelovers/tsdx@4.1.5...@bluelovers/tsdx@4.1.6) (2026-12-06)
 
 
