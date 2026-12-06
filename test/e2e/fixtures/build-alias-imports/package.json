@@ -1,0 +1,10 @@
+{
+  "name": "build-alias-imports",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsdx build"
+  },
+  "imports": {
+    "#/*": "./src/*.ts"
+  }
+}
