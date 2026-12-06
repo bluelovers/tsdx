@@ -1,12 +1,19 @@
 import { realpathSync } from 'fs-extra';
 import { relative, resolve } from 'upath2';
 
+/**
+ * 以專案根目錄 (App Directory) 為基準建立路徑解析函式；
+ * 未指定 `cwd` 時改用 `process.cwd()`
+ *
+ * `resolveApp()` 回傳絕對路徑、`relativeApp()` 回傳相對路徑；
+ * 兩者回傳型別皆為輸入的字面型別 (Literal Type)，而非一般 `string`
+ */
 export function _makeAppDirectoryFn(cwd?: string)
 {
 	cwd ??= process.cwd()
 
 	/**
-	 * Make sure any symlinks in the project folder are resolved:
+	 * 將專案資料夾中的 symlink (Symbolic Link) 解析為真實路徑：
 	 * https://github.com/facebookincubator/create-react-app/issues/637
 	 */
 	const appDirectory = realpathSync(cwd);
@@ -24,6 +31,9 @@ export function _makeAppDirectoryFn(cwd?: string)
 	} as const
 }
 
+/**
+ * 建立專案路徑表 (Path Map)；所有值皆為以 `appDirectory` 為基準解析出的絕對路徑
+ */
 export function _makeAppPathsCore(cwd?: string)
 {
 	const {
