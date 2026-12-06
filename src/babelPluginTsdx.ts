@@ -2,6 +2,7 @@ import { createConfigItem } from '@babel/core';
 import { createBabelInputPluginFactory } from '@rollup/plugin-babel';
 import merge from 'lodash.merge';
 import { EnumTsdxFormat } from '@ts-type/tsdx-extensions-by-format';
+import { createBabelModuleResolverOptions } from './babelModuleResolver';
 
 export const isTruthy = (obj?: any) => {
   if (!obj) {
@@ -81,6 +82,7 @@ export const babelPluginTsdx = createBabelInputPluginFactory(() => ({
           // don't pollute global env as this is being used in a library
           method: 'usage-pure',
         },
+        createBabelModuleResolverOptions(customOptions.tsconfigPath),
         {
           name: 'babel-plugin-const-enum',
           transform: "removeConst",

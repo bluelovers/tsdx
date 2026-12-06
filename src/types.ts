@@ -60,6 +60,12 @@ export interface PackageJson {
   eslint?: any;
   dependencies?: { [packageName: string]: string };
   devDependencies?: { [packageName: string]: string };
+  /**
+   * Node.js Subpath Imports（`#specifier`）
+   *
+   * @see https://nodejs.org/api/packages.html#imports
+   */
+  imports?: { [specifier: string]: unknown };
   engines?: {
     node?: string;
   };

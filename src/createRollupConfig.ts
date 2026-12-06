@@ -324,6 +324,7 @@ export async function createRollupConfig(
           targets: opts.target === 'node' ? { node: opts.targetVersion ?? '12' } : undefined,
           extractErrors: opts.extractErrors,
           format: opts.format,
+          tsconfigPath,
         },
         babelHelpers: 'bundled',
         inputSourceMap: true as any,
