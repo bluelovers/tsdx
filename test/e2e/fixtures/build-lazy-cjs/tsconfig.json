@@ -1,6 +1,27 @@
 {
   "extends": "@bluelovers/tsconfig/tsdx/index.json",
   "compilerOptions": {
-    "declaration": true
-  }
+    "importHelpers": true,
+    "moduleResolution": "bundler",
+
+    "types": [
+      "node"
+    ],
+
+
+    "ignoreDeprecations": "6.0",
+    "rootDir": "src",
+    "paths": {
+      "@/*": ["./src/*"],
+      "#/*": ["./*"]
+    }
+  },
+  "exclude": [
+    "dist",
+    "node_modules",
+    "__fixtures__",
+    "__snapshots__",
+    "coverage",
+    "test"
+  ]
 }
