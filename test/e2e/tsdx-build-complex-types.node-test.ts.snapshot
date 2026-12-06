@@ -1,0 +1,8 @@
+exports[`build complex types > should count extend occurrences in compile outputs 1`] = `
+{
+  "dist/index.esm.mjs": 3,
+  "dist/index.cjs.development.cjs": 3,
+  "dist/index.cjs.production.min.cjs": 3,
+  "dist/index.d.ts": 0
+}
+`;

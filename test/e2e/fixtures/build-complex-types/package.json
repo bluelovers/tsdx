@@ -1,0 +1,7 @@
+{
+  "name": "build-complex-types",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsdx build"
+  }
+}
