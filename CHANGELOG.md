@@ -3,6 +3,45 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.1.6](https://github.com/bluelovers/tsdx/compare/@bluelovers/tsdx@4.1.5...@bluelovers/tsdx@4.1.6) (2026-12-06)
+
+
+### BREAKING CHANGES
+
+* **cli:** 強化 test 指令對測試路徑與 testMatch 的支援
+
+
+
+### ✨　Features
+
+* **cli:** 強化 test 指令對測試路徑與 testMatch 的支援 ([87b39a1](https://github.com/bluelovers/tsdx/commit/87b39a1a970185d0a47999f0dab283d86176115c))
+
+
+### 📦　Code Refactoring
+
+* **config:** 更新 TypeScript 模組解析策略並擴充測試路徑常數 ([eaf5190](https://github.com/bluelovers/tsdx/commit/eaf51903e6c83b4d679a136a22f9b73e6381ae86))
+* **deps:** 更新依賴版本並調整開發環境配置 ([33b0d51](https://github.com/bluelovers/tsdx/commit/33b0d51df1d628b3baf08360f2ed9b8615557de7))
+* **fixtures:** 優化整合測試環境的 TypeScript 配置 ([766cbaf](https://github.com/bluelovers/tsdx/commit/766cbafd4e25c40626b8cf93f067eb9900bae401))
+
+
+### 🚨　Tests
+
+* **e2e:** 更新端對端測試的 tsconfig 測試案例 ([800f141](https://github.com/bluelovers/tsdx/commit/800f141e226ffbafa0815df6987f168ac1812879))
+* **fixtures:** 更新 tsconfig 整合測試配置 ([f3507ca](https://github.com/bluelovers/tsdx/commit/f3507cada3154feb62e7996d432d4e5b128e95c3))
+* **path:** 優化測試路徑解析機制並新增多格式支援檔案 ([7f338d6](https://github.com/bluelovers/tsdx/commit/7f338d66d848623fb25a36be1df73beb66f6f776))
+
+
+### 🛠　Build System
+
+* **config:** 將 package scripts 從 yarn 改為 pnpm ([bb32e26](https://github.com/bluelovers/tsdx/commit/bb32e266aaaca7b3f5a3ccc05bf0f6ad35f3a78a))
+
+
+### ♻️　Chores
+
+* **deps:** 更新開發依賴並調整 gitignore 配置 ([389812f](https://github.com/bluelovers/tsdx/commit/389812f5fef7b5d87142b2805095719759036864))
+
+
+
 ## [4.1.5](https://github.com/bluelovers/tsdx/compare/@bluelovers/tsdx@4.1.2...@bluelovers/tsdx@4.1.5) (2025-10-08)
 
 **Note:** Version bump only for package @bluelovers/tsdx
