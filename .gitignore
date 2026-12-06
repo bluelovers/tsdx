@@ -226,3 +226,9 @@ dist/*.umd.*.*s
 !/.storybook/
 /dist/
 /stage-*
+
+!test/__root-core.cjs
+!test/__root-core.d.cts
+!test/__root-core.d.mts
+!test/__root-core.d.ts
+!test/__root-core.mjs
