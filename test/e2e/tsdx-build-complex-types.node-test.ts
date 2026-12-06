@@ -174,6 +174,23 @@ describe('build complex types', () =>
 		t.assert.snapshot(counts);
 	});
 
+	/**
+	 * 載入編譯檔後，fixture 已在共用的 dayjs 實例上註冊 plugin，
+	 * 直接呼叫驗證註冊後的方法可用
+	 */
+	test('should call dayjs plugin methods after loading the compiled bundle', (t: TestContext) =>
+	{
+		const stageRequire = createRequire(join(stagePath, 'noop.cjs'));
+
+		stageRequire(join(stagePath, 'dist/index.cjs'));
+
+		const dayjs = stageRequire('dayjs');
+
+		t.assert.strictEqual(typeof dayjs().isYesterday(), 'boolean');
+		t.assert.strictEqual(typeof dayjs().isToday(), 'boolean');
+		t.assert.strictEqual(typeof dayjs().isTomorrow(), 'boolean');
+	});
+
 	test('should evaluate circular imports, namespaces and generics at runtime', (t: TestContext) =>
 	{
 		const stageRequire = createRequire(join(stagePath, 'noop.cjs'));

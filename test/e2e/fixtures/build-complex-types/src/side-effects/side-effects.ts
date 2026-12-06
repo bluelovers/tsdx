@@ -5,7 +5,7 @@ import dayjs from 'dayjs';
 
 dayjs.extend(isYesterday);
 
-dayjs();
+// dayjs();
 
 /**
  * 無匯出、僅以副作用執行的邏輯：純函式呼叫，寫入區域外狀態
