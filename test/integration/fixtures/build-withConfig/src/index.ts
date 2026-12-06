@@ -1,3 +1,4 @@
+// @ts-ignore
 import './index.css';
 
 export const sum = (a: number, b: number) => {

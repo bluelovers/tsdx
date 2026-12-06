@@ -1,6 +1,8 @@
 {
   "compilerOptions": {
-    "module": "ESNext",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+
     "lib": ["dom", "esnext"],
     "declaration": true,
     "sourceMap": true,
@@ -10,7 +12,13 @@
     "noUnusedParameters": true,
     "noImplicitReturns": true,
     "noFallthroughCasesInSwitch": true,
-    "moduleResolution": "node",
+
+    "ignoreDeprecations": "6.0",
+
+    "types": [
+      "node"
+    ],
+
     "jsx": "react",
     "esModuleInterop": true,
     "skipLibCheck": true,
