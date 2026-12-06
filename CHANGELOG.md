@@ -3,6 +3,37 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.0.1](https://github.com/bluelovers/tsdx/compare/@bluelovers/tsdx@4.2.1...@bluelovers/tsdx@5.0.1) (2026-12-06)
+
+
+### BREAKING CHANGES
+
+* 版本從 4.2.1 升級至 5.0.0，包含大量依賴項的大版本更新，可能導致開發環境或建置流程需要調整。
+
+
+
+### 📦　Code Refactoring
+
+* **e2e:** 在測試 Fixture 中加入狀態偵錯日誌 ([bc6ba2d](https://github.com/bluelovers/tsdx/commit/bc6ba2d6e46e5fd967fdf3a1ae83955a2af7563f))
+
+
+### 🚨　Tests
+
+* **e2e:** 驗證模組載入後的副作用與插件註冊行為 ([da73eaa](https://github.com/bluelovers/tsdx/commit/da73eaad854f8a8e5a932d25a9460d1702268f98))
+* **e2e:** 新增複雜型別與副作用情境的端對端測試 ([2c2d6ee](https://github.com/bluelovers/tsdx/commit/2c2d6ee1a6733deee7509822056920196f13c102))
+
+
+### 🛠　Build System
+
+* 發佈 v5.0.0 並升級開發依賴與引入 pnpm workspace ([c63b2fd](https://github.com/bluelovers/tsdx/commit/c63b2fdcb352fca2fc0127ed8b2b8039e7dbf764))
+
+
+### 🔖　Miscellaneous
+
+* . ([8ecc932](https://github.com/bluelovers/tsdx/commit/8ecc932b3c53e308640b078c1d8de31fc129d18a))
+
+
+
 ## [4.2.1](https://github.com/bluelovers/tsdx/compare/@bluelovers/tsdx@4.1.6...@bluelovers/tsdx@4.2.1) (2026-12-06)
 
 
