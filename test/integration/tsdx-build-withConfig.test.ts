@@ -1,3 +1,5 @@
+/// <reference types="node" />
+/// <reference types="jest" />
 import { readFile } from 'fs-extra';
 
 import { execBinWithCache, shellSilentInCi } from '../utils/shell';
@@ -47,9 +49,5 @@ describe('integration :: tsdx build :: tsdx.config.js', () => {
     checkCompileFiles();
 
     expect(output.code).toBe(0);
-  });
-
-  afterAll(() => {
-    teardownStage(stageName);
   });
 });

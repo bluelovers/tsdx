@@ -1,11 +1,15 @@
+/// <reference types="node" />
+/// <reference types="jest" />
 import { execBinWithCache, shellSilentInCi } from '../utils/shell';
 import {
   checkCompileFiles,
   checkCompileFilesDeclarationCustom,
   getStageName,
+  getStagePath,
   setupStageWithFixture,
   teardownStage,
 } from '../utils/fixture';
+import { join } from 'upath2';
 
 shellSilentInCi();
 
@@ -35,7 +39,7 @@ describe('tsdx build :: build with custom tsconfig.json options', () => {
   it('should set __esModule according to esModuleInterop', () => {
     const output = execBinWithCache('build');
 
-    const lib = require(`../../${stageName}/dist/index.cjs.production.min.cjs`);
+    const lib = require(join(getStagePath(stageName), 'dist/index.cjs.production.min.cjs'));
     // if esModuleInterop: false, no __esModule is added, therefore undefined
     expect(lib.__esModule).toBe(undefined);
 
@@ -54,9 +58,5 @@ describe('tsdx build :: build with custom tsconfig.json options', () => {
     checkCompileFilesDeclarationCustom('typingsCustom');
 
     expect(output.code).toBe(0);
-  });
-
-  afterAll(() => {
-    teardownStage(stageName);
   });
 });

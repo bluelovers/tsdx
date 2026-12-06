@@ -1,5 +1,8 @@
-import { checkCompileFiles, getStageName, setupStageWithFixture, teardownStage } from '../utils/fixture';
+/// <reference types="node" />
+/// <reference types="jest" />
+import { checkCompileFiles, getStageName, getStagePath, setupStageWithFixture, teardownStage } from '../utils/fixture';
 import { execBin, shellSilentInCi } from '../utils/shell';
+import { join } from 'upath2';
 
 shellSilentInCi();
 
@@ -29,7 +32,7 @@ describe('build', () =>
 
 	it('sum', () =>
 	{
-		const sum = require(`../../${stageName}/dist/index.cjs`);
+		const sum = require(join(getStagePath(stageName), 'dist/index.cjs'));
 
 		expect(sum).toHaveProperty('sum')
 		expect(sum).toHaveProperty('default')
@@ -38,10 +41,4 @@ describe('build', () =>
 		expect(() => sum.sum(1, 1)).not.toThrow()
 		expect(() => sum.default(1, 1)).not.toThrow()
 	});
-
-	afterAll(() =>
-	{
-		teardownStage(stageName);
-	});
-
 });

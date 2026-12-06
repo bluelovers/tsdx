@@ -27,9 +27,4 @@ describe('tsdx test', () =>
 
 		expect(output.code).toBe(0);
 	});
-
-	afterAll(() =>
-	{
-		teardownStage(stageName);
-	});
 })

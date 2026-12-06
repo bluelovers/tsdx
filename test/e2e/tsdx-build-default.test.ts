@@ -1,5 +1,8 @@
+/// <reference types="node" />
+/// <reference types="jest" />
 import { execBinWithCache, grep, shellSilentInCi } from '../utils/shell';
-import { checkCompileFiles, setupStageWithFixture, teardownStage } from '../utils/fixture';
+import { checkCompileFiles, getStagePath, setupStageWithFixture, teardownStage } from '../utils/fixture';
+import { join } from 'upath2';
 import { mv, test } from 'shelljs';
 import { expectShellTestFile } from '../utils/test-utils';
 
@@ -35,7 +38,7 @@ describe('tsdx build :: zero-config defaults', () => {
   it('should create the library correctly', async () => {
     const output = execBinWithCache('build');
 
-    const lib = require(`../../${stageName}/dist`);
+    const lib = require(join(getStagePath(stageName), 'dist'));
     expect(lib.returnsTrue()).toBe(true);
     expect(lib.__esModule).toBe(true); // test that ESM -> CJS interop was output
 

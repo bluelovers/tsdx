@@ -1,7 +1,7 @@
 import path from 'upath2';
 import { cd, ln, mkdir, rm } from 'shelljs';
-import { __ROOT } from '../__root';
-import { copySync } from 'fs-extra';
+import { __ROOT, __TEST_TEMP } from '../__root';
+import { copySync, ensureDirSync } from 'fs-extra';
 import { fsSameRealpath } from 'path-is-same';
 import { grep } from './shell';
 import { expectShellTestFile } from './test-utils';
@@ -10,7 +10,7 @@ export const rootDir = __ROOT;
 
 export function getStagePath(stageName: string)
 {
-  const stagePath = path.join(rootDir, stageName);
+  const stagePath = path.join(__TEST_TEMP, stageName);
 
   if (fsSameRealpath(rootDir, stagePath))
   {
@@ -36,7 +36,7 @@ export function setupStageWithFixture(
   fixtureName: string
 ): void {
   const stagePath = getStagePath(stageName);
-  mkdir(stagePath);
+  mkdir('-p', stagePath);
   copySync(`${rootDir}/test/${getFixturePath(testDir, fixtureName)}/`, `${stagePath}/`, {
     preserveTimestamps: true,
     overwrite: true,

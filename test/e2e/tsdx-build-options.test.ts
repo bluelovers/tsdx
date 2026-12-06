@@ -1,3 +1,5 @@
+/// <reference types="node" />
+/// <reference types="jest" />
 import { checkCompileFiles, setupStageWithFixture, teardownStage } from '../utils/fixture';
 import { execBinWithCache, grep, shellSilentInCi } from '../utils/shell';
 import { expectShellTestFile } from '../utils/test-utils';
@@ -40,9 +42,5 @@ describe('tsdx build :: options', () => {
 
     const matched = grep(/regeneratorRuntime = r/, ['dist/build-default.*.js']);
     expect(matched).toBeFalsy();
-  });
-
-  afterAll(() => {
-    teardownStage(stageName);
   });
 });

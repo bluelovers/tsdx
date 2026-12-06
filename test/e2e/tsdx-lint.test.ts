@@ -1,3 +1,5 @@
+/// <reference types="node" />
+/// <reference types="jest" />
 import { getFixturePath, setupStageWithFixture, teardownStage } from '../utils/fixture';
 import { join } from 'upath2';
 import { __ROOT_TEST } from '../__root';
@@ -112,10 +114,6 @@ describe('tsdx lint', () => {
 
       expectShellTestFile('.eslintrc.js');
       expect(output.code).toBe(0);
-    });
-
-    afterAll(() => {
-      teardownStage(stageName);
     });
   });
 });

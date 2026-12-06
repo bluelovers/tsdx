@@ -1,3 +1,5 @@
+/// <reference types="node" />
+/// <reference types="jest" />
 import { execBinWithCache, shellSilentInCi } from '../utils/shell';
 import { checkCompileFiles, grepCompileFiles, setupStageWithFixture, teardownStage } from '../utils/fixture';
 
@@ -48,9 +50,5 @@ describe('integration :: tsdx build :: .babelrc.js', () => {
     checkCompileFiles();
 
     expect(output.code).toBe(0);
-  });
-
-  afterAll(() => {
-    teardownStage(stageName);
   });
 });

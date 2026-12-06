@@ -1,5 +1,8 @@
-import { checkCompileFiles, setupStageWithFixture, teardownStage } from '../utils/fixture';
+/// <reference types="node" />
+/// <reference types="jest" />
+import { checkCompileFiles, getStagePath, setupStageWithFixture, teardownStage } from '../utils/fixture';
 import { execBinWithCache, shellSilentInCi } from '../utils/shell';
+import { join } from 'upath2';
 import { expectShellTestFile } from '../utils/test-utils';
 
 shellSilentInCi()
@@ -28,7 +31,7 @@ describe('integration :: tsdx build :: options', () => {
   it('should have correct errors/codes.json', () => {
     const output = execBinWithCache('build --extractErrors');
 
-    const errors = require(`../../${stageName}/errors/codes.json`);
+    const errors = require(join(getStagePath(stageName), 'errors/codes.json'));
     expect(errors['0']).toBe('error occurred! o no');
     // TODO: warning is actually not extracted, only invariant
     // expect(errors['1']).toBe('warning - water is wet');
@@ -42,9 +45,5 @@ describe('integration :: tsdx build :: options', () => {
     checkCompileFiles();
 
     expect(output.code).toBe(0);
-  });
-
-  afterAll(() => {
-    teardownStage(stageName);
   });
 });
