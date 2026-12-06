@@ -232,3 +232,4 @@ dist/*.umd.*.*s
 !test/__root-core.d.mts
 !test/__root-core.d.ts
 !test/__root-core.mjs
+typingsCustom/index.d.ts
