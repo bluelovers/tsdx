@@ -69,6 +69,7 @@ export class Store<T extends { id: string }>
 
 	add(item: T): this
 	{
+		console.log('indexSideEffectState', indexSideEffectState);
 		this.#items.set(item.id, item);
 		return this;
 	}
