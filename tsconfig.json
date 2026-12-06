@@ -8,7 +8,10 @@
     "esModuleInterop": true,
     "outDir": "dist",
     "declaration": true,
-    "module": "commonjs",
+
+    "module": "node16",
+    "moduleResolution": "node16",
+
     "rootDir": "src",
     "strict": false,
     "noUnusedLocals": true,
@@ -19,10 +22,17 @@
     "target": "ES2019",
     "preserveConstEnums": true,
 
-    "moduleResolution": "node",
+
     "newLine": "lf",
 
+
+
     "ignoreDeprecations": "6.0",
+
+    "types": [
+      "jest",
+      "node"
+    ],
 
     "sourceMap": true,
     "inlineSources": true
