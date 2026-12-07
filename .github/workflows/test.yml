@@ -63,3 +63,7 @@ jobs:
         run: |
           pnpm run build
           pnpm run test:post-build
+
+          if "${{ matrix.node-version }}" != "20"; then
+            node --run test:node
+          fi
