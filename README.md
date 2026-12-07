@@ -184,6 +184,8 @@ export = _
 }
 ```
 
+`types` 欄位用來主動指定要載入的 global types——新版 TypeScript 預設不載入，需在此明列（`jest`、`node` 分別對應 `@types/jest`、`@types/node`；未安裝對應套件時會出現下方 FAQ 的錯誤）。
+
 ## TypeScript 版本要求
 
 請使用 TypeScript < 7 才能使用本專案的打包模式，推薦為 `typescript@6`。
@@ -203,3 +205,18 @@ yarn-tool init <pkg> --tsdx
 ### `test`
 
 `test` 指令目前是依賴 Jest，已停止維護；建議改用 Node.js 原生測試 (node:test)、Vitest，或任何你喜歡的測試框架。
+
+## 錯誤處理 FAQ
+
+### 找不到 `@types/node` 或 `undici-types`
+
+部分環境下（常見發生於 pnpm）會出現「找不到 `@types/node`」，或找到了 `@types/node` 卻無法找到其內包含的 `undici-types`。本專案推薦的 `tsconfig.json` 模板 `compilerOptions.types` 含 `node`，未安裝對應型別套件時即會觸發。
+
+原因：pnpm 預設採用嚴格的 `node_modules` 結構，未顯式安裝的相依套件不會暴露給專案，型別套件的相依（如 `undici-types`）因此無法解析。
+
+透過顯式安裝即可解決——將缺少的套件加入專案的 `devDependencies`：
+
+```bash
+pnpm add -D @types/node
+pnpm add -D undici-types
+```
