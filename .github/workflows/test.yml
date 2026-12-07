@@ -7,7 +7,7 @@ on:
       - master
       - main
     paths-ignore:
-      - 'test/**'
+      # - 'test/**'
       - '.run/**'
       - '.github/**'
       - '/*.*'
@@ -60,4 +60,6 @@ jobs:
       - name: run script
         if: success()
 #        env:
-        run: pnpm run test
+        run: |
+          pnpm run build
+          pnpm run test:post-build
