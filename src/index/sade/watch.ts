@@ -7,10 +7,10 @@ import { RollupWatchOptions, watch, WatcherOptions } from 'rollup';
 import { clearConsole } from '../../utils';
 import chalk from 'chalk';
 import { logError } from '../../logError';
-import { moveTypes } from '../../deprecated';
+import { moveTypes } from '../../deprecated-app';
 import { normalizeOpts } from '../normalizeOpts';
-import { cleanDistFolder } from '../cleanDistFolder';
-import { writeCjsEntryFile } from '../writeCjsEntryFile';
+import { cleanDistFolder } from '../cleanDistFolder-app';
+import { writeCjsEntryFile } from '../writeCjsEntryFile-app';
 import { EnumTsdxFormat } from '@ts-type/tsdx-extensions-by-format';
 
 prog

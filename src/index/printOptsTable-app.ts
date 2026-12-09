@@ -6,7 +6,7 @@ import { paths } from '../constants';
 import { pathInsideDirectory } from 'path-in-dir';
 import chalk from 'chalk';
 import { relative, normalize } from 'upath2';
-import { handleTsconfigPath } from '../utils/ts';
+import { handleTsconfigPath } from '../utils/ts-app';
 
 export function printOptsTable<T extends NormalizedOpts>(opts: T)
 {

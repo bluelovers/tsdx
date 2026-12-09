@@ -1,10 +1,10 @@
 import { OutputOptions, RollupOptions } from 'rollup';
 import { NormalizedOpts, TsdxOptions } from './types';
 
-import { createRollupConfig } from './createRollupConfig';
+import { createRollupConfig } from './createRollupConfig-app';
 import { EnumTsdxFormat, IModuleFormat, isAllowedFormat } from '@ts-type/tsdx-extensions-by-format';
 import { map } from 'bluebird';
-import { loadTsdxConfig } from './loadTsdxConfig';
+import { loadTsdxConfig } from './loadTsdxConfig-app';
 import { tryImportTypescript } from './utils/try-import';
 
 export function createBuildAllInputs(opts: NormalizedOpts)

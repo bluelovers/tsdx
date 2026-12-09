@@ -14,13 +14,14 @@ import typescript from 'rollup-plugin-typescript2';
 // @ts-ignore
 import cleanup from 'rollup-plugin-cleanup';
 
-import { extractErrors } from './errors/extractErrors';
+import { extractErrors } from './errors/extractErrors-app';
 import { babelPluginTsdx } from './babelPluginTsdx';
 import { TsdxOptions } from './types';
 import { getCurrentTsconfig } from 'get-current-tsconfig';
 import { RollupBabelInputPluginOptions } from '@rollup/plugin-babel';
 import { EnumTsdxFormat } from '@ts-type/tsdx-extensions-by-format';
-import { assertTsconfigPathExists, handleTsconfigPath } from './utils/ts';
+import { assertTsconfigPathExists } from './utils/ts';
+import { handleTsconfigPath } from './utils/ts-app';
 import { rollupDtsBundleGenerator } from './plugin/rollupDtsBundleGenerator';
 import { tryImportTypescript } from './utils/try-import';
 

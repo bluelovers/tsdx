@@ -2,7 +2,7 @@ import { createConfigItem } from '@babel/core';
 import { createBabelInputPluginFactory } from '@rollup/plugin-babel';
 import merge from 'lodash.merge';
 import { EnumTsdxFormat } from '@ts-type/tsdx-extensions-by-format';
-import { createBabelModuleResolverOptions } from './babelModuleResolver';
+import { createBabelModuleResolverOptions } from './babelModuleResolver-app';
 
 export const isTruthy = (obj?: any) => {
   if (!obj) {
@@ -108,7 +108,7 @@ export const babelPluginTsdx = createBabelInputPluginFactory(() => ({
           optimizeConstEnums: true,
         },
         isTruthy(customOptions.extractErrors) && {
-          name: './errors/transformErrorMessages',
+          name: './errors/transformErrorMessages-app',
         },
       ].filter(Boolean)
     );

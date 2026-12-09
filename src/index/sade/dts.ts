@@ -1,6 +1,6 @@
 import { prog } from './_';
 import { paths } from '../../constants';
-import { createProgressEstimator } from '../../createProgressEstimator';
+import { createProgressEstimator } from '../../createProgressEstimator-app';
 import { tsdxDtsBundleGeneratorAsync } from '../../plugin/rollupDtsBundleGenerator';
 
 prog

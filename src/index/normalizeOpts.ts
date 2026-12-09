@@ -1,5 +1,5 @@
 import { NormalizedOpts, WatchOpts } from '../types';
-import { appPackageJson } from './appPackageJson';
+import { appPackageJson } from './appPackageJson-app';
 import { getInputs } from './getInputs';
 import { EnumTsdxFormat, IModuleFormat } from '@ts-type/tsdx-extensions-by-format';
 import { array_unique } from 'array-hyper-unique';
