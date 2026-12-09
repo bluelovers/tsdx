@@ -1,6 +1,6 @@
 import { external, safePackageName } from './utils';
 import { safeVariableName } from 'safe-variable-name';
-import { paths } from './constants';
+import { paths } from './app-constants';
 import { InputPluginOption, OutputOptions, RollupOptions } from 'rollup';
 import terser from '@rollup/plugin-terser';
 import { DEFAULT_EXTENSIONS as DEFAULT_BABEL_EXTENSIONS } from '@babel/core';

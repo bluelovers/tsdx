@@ -1,5 +1,5 @@
 import { PackageJson } from '../types';
-import { paths } from '../constants';
+import { paths } from '../app-constants';
 import { readJSONSync } from 'fs-extra';
 
 let appPackageJson: PackageJson;

@@ -1,5 +1,5 @@
 import { remove } from 'fs-extra';
-import { paths } from '../constants';
+import { paths } from '../app-constants';
 
 export async function cleanDistFolder()
 {

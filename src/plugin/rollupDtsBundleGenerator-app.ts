@@ -1,5 +1,5 @@
 import { type BundlerConfig } from 'dts-bundle-generator/config-schema';
-import { paths, relativeApp, resolveApp } from '../constants';
+import { paths, relativeApp, resolveApp } from '../app-constants';
 import { handleTsconfigPath } from '../utils/ts-app';
 import { readJSONSync } from 'fs-extra';
 import { generateDtsBundle } from 'dts-bundle-generator';

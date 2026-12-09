@@ -1,6 +1,6 @@
 import { NormalizedOpts, TsdxOptions } from '../types';
 import { findTsconfig } from '@yarn-tool/find-tsconfig';
-import { paths } from '../constants';
+import { paths } from '../app-constants';
 import { resolve } from 'upath2';
 
 export function handleTsconfigPath<T extends Pick<NormalizedOpts | TsdxOptions, 'tsconfig'>>(opts: T)

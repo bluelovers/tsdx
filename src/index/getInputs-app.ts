@@ -4,7 +4,7 @@ import glob from 'tiny-glob/sync';
 import { IModuleFormat } from '@ts-type/tsdx-extensions-by-format';
 import { map } from 'bluebird';
 import isGlob from 'is-glob';
-import { resolveApp } from '../constants';
+import { resolveApp } from '../app-constants';
 
 export async function getInputsWithFormat(
 	entries: string | string[],

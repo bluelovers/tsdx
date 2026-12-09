@@ -3,7 +3,7 @@ import { existsSync, outputFile } from 'fs-extra';
 import chalk from 'chalk';
 import { createEslintConfig } from '../../createEslintConfig';
 import { appPackageJson } from '../appPackageJson-app';
-import { paths } from '../../constants';
+import { paths } from '../../app-constants';
 import { ESLint } from 'eslint';
 
 prog

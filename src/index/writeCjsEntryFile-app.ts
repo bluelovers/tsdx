@@ -1,7 +1,7 @@
 import { safePackageName } from '../utils';
 import { outputFile } from 'fs-extra';
 import { join } from 'path';
-import { paths } from '../constants';
+import { paths } from '../app-constants';
 
 export function writeCjsEntryFile(name: string)
 {

@@ -2,7 +2,7 @@ import { NormalizedOpts } from '../types';
 import Table from 'cli-table3';
 import { pkg } from './_';
 import { inspect } from 'util';
-import { paths } from '../constants';
+import { paths } from '../app-constants';
 import { pathInsideDirectory } from 'path-in-dir';
 import chalk from 'chalk';
 import { relative, normalize } from 'upath2';

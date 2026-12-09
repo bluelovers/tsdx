@@ -13,7 +13,7 @@ import { logError } from '../../logError';
 import { assertCheckEntryExists } from '../checkEntryExists';
 import { defaultFormatOrder, EnumTsdxFormat } from '@ts-type/tsdx-extensions-by-format';
 
-import { relativeApp } from '../../constants';
+import { relativeApp } from '../../app-constants';
 
 prog
 	.command('build')

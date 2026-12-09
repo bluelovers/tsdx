@@ -1,7 +1,7 @@
 import { prog } from './_';
 import { createJestConfig, JestConfigOptions } from '../../createJestConfig';
 import { dirname, isAbsolute } from 'path';
-import { paths, resolveApp } from '../../constants';
+import { paths, resolveApp } from '../../app-constants';
 import { appPackageJson } from '../appPackageJson-app';
 import { pathExists } from 'fs-extra';
 import { runCLI as jestRun } from 'jest';

@@ -1,4 +1,4 @@
-import { paths } from './constants';
+import { paths } from './app-constants';
 import { isFile } from './index/isFile';
 import { dynamicImport } from 'tsimportlib';
 import { type ITsdxConfig } from './loadTsdxConfig';

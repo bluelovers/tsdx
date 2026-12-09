@@ -1,6 +1,6 @@
 import { copy, pathExists, remove } from 'fs-extra';
 
-import { paths } from './constants';
+import { paths } from './app-constants';
 
 /*
   This was originally needed because the default

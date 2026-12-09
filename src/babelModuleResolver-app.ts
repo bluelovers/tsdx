@@ -1,6 +1,6 @@
 import { readJsonSync } from 'fs-extra';
 import { getCurrentTsconfig } from 'get-current-tsconfig';
-import { paths } from './constants';
+import { paths } from './app-constants';
 import { PackageJson } from './types';
 import { type IBabelModuleResolverOptions } from './babelModuleResolver';
 

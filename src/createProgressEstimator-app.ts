@@ -1,6 +1,6 @@
 import { ensureDir } from 'fs-extra';
 
-import { paths } from './constants';
+import { paths } from './app-constants';
 
 const progressEstimator = require('progress-estimator');
 
