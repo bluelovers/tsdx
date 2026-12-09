@@ -3,6 +3,49 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.0.2](https://github.com/bluelovers/tsdx/compare/@bluelovers/tsdx@5.0.1...@bluelovers/tsdx@5.0.2) (2026-12-09)
+
+
+### BREAKING CHANGES
+
+* **deps:** 調降開發依賴版本並新增 tsx 執行工具
+
+
+
+### ✨　Features
+
+* **docs:** 新增專案說明文件 README.md ([87b0f8c](https://github.com/bluelovers/tsdx/commit/87b0f8c5c5a3f060ed1c971b0d402862059277dc))
+
+
+### 📚　Documentation
+
+* **readme:** 更新 TypeScript 型別配置說明與常見錯誤 FAQ ([7a71925](https://github.com/bluelovers/tsdx/commit/7a7192561d47ec7bc5c9ea118c7b0e661c42f4d4))
+
+
+### 🛠　Build System
+
+* **ci:** 在測試工作流中新增非 Node.js 20 版本之測試步驟 ([30f5dde](https://github.com/bluelovers/tsdx/commit/30f5dde4a50251cddbdb4efc8a2147ef1162477e))
+* **deps:** 調降開發依賴版本並新增 tsx 執行工具 ([0df2a27](https://github.com/bluelovers/tsdx/commit/0df2a276e13824d218f2e093b80668bcd006b3f3))
+
+
+### ⚙️　Continuous Integration
+
+* 修改測試工作流以包含構建步驟 ([9118b4a](https://github.com/bluelovers/tsdx/commit/9118b4aaf4de7bde68814ca5fdcd0fffbd27c53c))
+
+
+### ♻️　Chores
+
+* **docs:** 重新命名舊版 README 檔案 ([4078910](https://github.com/bluelovers/tsdx/commit/40789100c6161a8256136eb26fef88d8b9c27234))
+
+
+### 🔖　Miscellaneous
+
+* . ([371f78d](https://github.com/bluelovers/tsdx/commit/371f78d6ea2af857de6a6d92e9b6637b5f037029))
+* . ([926033e](https://github.com/bluelovers/tsdx/commit/926033e5c4bd87a5017581b482cebf0b136bd69d))
+* . ([6d029c5](https://github.com/bluelovers/tsdx/commit/6d029c58a67dff045087248cb5b55beef91a809f))
+
+
+
 ## [5.0.1](https://github.com/bluelovers/tsdx/compare/@bluelovers/tsdx@4.2.1...@bluelovers/tsdx@5.0.1) (2026-12-06)
 
 
