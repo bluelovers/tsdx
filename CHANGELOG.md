@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.0.3](https://github.com/bluelovers/tsdx/compare/@bluelovers/tsdx@5.0.2...@bluelovers/tsdx@5.0.3) (2026-12-09)
+
+
+
+### 📦　Code Refactoring
+
+* **config:** 更新路徑常數定義並修正引用路徑 ([ea333b5](https://github.com/bluelovers/tsdx/commit/ea333b5fe8c1bbe83a76b6afacd061557ed2694c))
+* **core:** 重構核心邏輯並將模組拆分為 `-app` 結尾檔案 ([1e0a309](https://github.com/bluelovers/tsdx/commit/1e0a30912c8478281d8b8676d58656ec77989ad9))
+
+
+
 ## [5.0.2](https://github.com/bluelovers/tsdx/compare/@bluelovers/tsdx@5.0.1...@bluelovers/tsdx@5.0.2) (2026-12-09)
 
 
