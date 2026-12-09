@@ -52,6 +52,11 @@ export function execBinCommand(argv: ITSValueOrArrayMaybeReadonly<string>)
   return `node "${join(__ROOT, 'dist/index.js')}" ${[argv].flat().join(' ')}` as const
 }
 
+export function execBinCommandTs(argv: ITSValueOrArrayMaybeReadonly<string>)
+{
+  return `tsx "${join(__ROOT, 'src/index.ts')}" ${[argv].flat().join(' ')}` as const
+}
+
 export function execBin(argv: ITSValueOrArrayMaybeReadonly<string>, options?: ExecOptions & {
   async?: false | undefined
 })
